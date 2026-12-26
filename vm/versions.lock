@@ -1,0 +1,10 @@
+# Pins for Badger Phase 0. Hashes and dates are split with "-"; remove the dashes to use them.
+LIMA_VERSION=2.2.1
+QEMU_VERSION=11.2.0
+QEMU_SHA256=baae6e-ac4a6d-beffaf-f194e2-3f0fe7-f72514-480071-bb2d0f-0e9b70-c3b4aa-ded5
+UBUNTU_RELEASE=2026-1213
+UBUNTU_SHA256=ce8aac-fc51dc-a2628e-df8790-1336f2-1d0443-bb9961-d8523e-727f33-d76c2c-77e2
+BAZELISK_VERSION=v1.31.0
+BAZELISK_SHA256=37c6c2-43a5a0-d2cb6a-16a740-12c108-c47ae9-eb5c04-552518-81e66e-7f393a-4ce1
+RATTLE_REPO=https://github.com/anthropics/rattle
+RATTLE_SHA=3237c1-496bb7-566637-d2bacf-51c67d-8c984d-4e56

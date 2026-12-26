@@ -1,0 +1,23 @@
+# Rendered by up.sh (__HOME__ placeholders). Isolated instance in its own LIMA_HOME.
+minimumLimaVersion: "2.2.1"
+vmType: qemu
+arch: x86_64
+images:
+  - location: "__BADGER_HOME__/dl/ubuntu-noble-amd64.img"
+    arch: x86_64
+cpus: 10
+memory: 28GiB
+# Hard cap: with 63 GiB free at creation the host cannot drop below the 40 GiB floor from VM growth alone.
+disk: 20GiB
+mountType: 9p
+mounts:
+  - location: "__HOME__/code/badger"
+    mountPoint: /badger
+    writable: true
+vmOpts:
+  qemu:
+    cpuType:
+      x86_64: "max,-avx512vl,-pdpe1gb"
+containerd:
+  system: false
+  user: false
