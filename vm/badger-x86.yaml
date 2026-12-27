@@ -6,6 +6,7 @@ images:
   - location: "__BADGER_HOME__/dl/ubuntu-noble-amd64.img"
     arch: x86_64
 cpus: 10
+# 28 GiB while building the toolchain; afterwards: limactl edit badger --memory 16
 memory: 28GiB
 # Hard cap: with 63 GiB free at creation the host cannot drop below the 40 GiB floor from VM growth alone.
 disk: 20GiB

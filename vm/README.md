@@ -19,3 +19,9 @@ limactl shell badger sudo systemd-run --unit=badger-toolchain --uid=$(id -u) -E 
 
 `watchdog.sh` stops the VM if the host's free disk gets near 40 GiB. Hashes and dates in
 `versions.lock` are split with `-`. Emulated timings are not performance evidence.
+
+## Status (2026-12-26)
+
+The CPU gate and the mount check pass. The Rattle bootstrap was stopped under emulation: stage 0
+(building AnTT) was still compiling after 116 minutes. Upstream quotes about 15 minutes for that build
+and 4 to 6 hours for the whole bootstrap on 12 native cores.
