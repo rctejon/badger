@@ -1,0 +1,22 @@
+# Badger build VM: ARM64 Ubuntu on Apple's virtualization, x86-64 programs through Rosetta.
+# up-rosetta.sh fills in __BADGER_HOME__ and __HOME__.
+minimumLimaVersion: "2.2.1"
+vmType: vz
+arch: aarch64
+rosetta:
+  enabled: true
+  binfmt: true
+images:
+  - location: "__BADGER_HOME__/dl/ubuntu-noble-arm64.img"
+    arch: aarch64
+cpus: 10
+memory: 28GiB   # Stage 1 of the Rattle bootstrap peaks near 20 GiB
+disk: 28GiB
+mountType: virtiofs
+mounts:
+  - location: "__HOME__/code/badger"
+    mountPoint: /badger
+    writable: true
+containerd:
+  system: false
+  user: false
