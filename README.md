@@ -23,4 +23,6 @@ This is the entry point of the engine: the umbrella package that composes the ot
 
 ## Status
 
-Early stage: no code yet.
+Phase 1: a fixed-point maths library, a software rasterizer and a turning cube, written in Rattle with their proofs, and a
+native window for macOS. `g1/check-g1.sh` checks the commits pinned in `g1/g1.lock`; `g1/live.sh` runs the cube in the window.
+Whether the phase is accepted is decided by hand, after those checks.

@@ -42,5 +42,5 @@ BADGER_VM=badger ./check-g0.sh                             # host: exit gate
 ## Status (2026-12-27)
 
 On `badger-rosetta` the bootstrap finished with Stage 4 equal to Stage 5, in two parts: `bootstrap.sh` up to
-Stage 2, then its own remaining lines from Stage 3. The self-tests pass, and `badger-math` has `add_sat` proved
-with a negative control that is rejected.
+Stage 2, then its own remaining lines from Stage 3. The self-tests pass, and `badger-math` had a first proved
+function with a negative control that is rejected. Phase 1 replaced that function with the `Fx` type.

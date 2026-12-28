@@ -1,0 +1,5 @@
+# The commits that Gate G1 is checked at. Hashes are split every 6 characters.
+badger-math = 98a546-a26edb-7552a7-935aeb-f6ccd7-f54eb2-aa62
+badger-window = e09f9e-6a93fb-7f5525-95d392-beff05-f74d3b-82ca
+badger-softrender = 9ceff4-b61a80-478b26-cb0785-b2dea2-a6ed6e-0c3d
+badger-playground = d753fc-1cce0c-a53319-937f96-6a32b1-e6052f-e1f5
