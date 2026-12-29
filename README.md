@@ -25,4 +25,9 @@ This is the entry point of the engine: the umbrella package that composes the ot
 
 Phase 1: a fixed-point maths library, a software rasterizer and a turning cube, written in Rattle with their proofs, and a
 native window for macOS. `g1/check-g1.sh` checks the commits pinned in `g1/g1.lock`; `g1/live.sh` runs the cube in the window.
-Whether the phase is accepted is decided by hand, after those checks.
+
+Phase 2: the world model (`badger-ecs`), the tick with its state hash (`badger-core`), and a swarm of 100,000 moving dots in
+`badger-playground`. `g2/check-g2.sh` checks the commits pinned in `g2/g2.lock` from clean clones, `g2/live.sh` shows the swarm in
+the window, and the speed is measured on GitHub's x86-64 machine (`bench` branch of `badger-playground`).
+
+Whether a phase is accepted is decided by hand, after those checks.

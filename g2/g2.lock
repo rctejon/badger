@@ -1,0 +1,7 @@
+# The commits that Gate G2 is checked at. Hashes are split every 6 characters.
+badger-math = aca29d-4d1855-1f8453-494380-30b2e7-314120-ea60
+badger-ecs = 466bbc-816b58-220567-ac78b8-046e13-8e3f1e-d683
+badger-core = af8ead-54bfe8-4b01bd-1681d3-58cc40-505674-01ab
+badger-softrender = 9ceff4-b61a80-478b26-cb0785-b2dea2-a6ed6e-0c3d
+badger-window = e09f9e-6a93fb-7f5525-95d392-beff05-f74d3b-82ca
+badger-playground = 2c973a-e6b21a-f9a93f-60bc42-08ed9e-d53ce4-5c48
